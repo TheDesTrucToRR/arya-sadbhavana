@@ -1,0 +1,61 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; -webkit-tap-highlight-color: transparent; }
+  body { @apply bg-ivory text-ink font-sans antialiased; }
+  h1, h2, h3, h4 { @apply font-display text-brand; }
+  ::selection { background: #B8923A55; }
+}
+
+@layer components {
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-none px-5 py-3 text-xs font-medium uppercase tracking-luxe transition-colors duration-200 disabled:cursor-not-allowed disabled:opacity-50 min-h-[44px];
+  }
+  .btn-primary { @apply btn bg-brand text-ivory hover:bg-brand-700; }
+  .btn-gold { @apply btn bg-gold text-brand-900 hover:bg-gold-400; }
+  .btn-outline { @apply btn border border-brand text-brand hover:bg-brand hover:text-ivory; }
+  .btn-whatsapp { @apply btn bg-[#1F7A4D] text-white hover:bg-[#186039]; }
+  .eyebrow { @apply text-[11px] font-medium uppercase tracking-luxe text-gold-600; }
+  .container-x { @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8; }
+  .input {
+    @apply w-full border border-gold/50 bg-ivory-50 px-3 py-3 text-sm text-ink outline-none transition focus:border-brand focus:ring-1 focus:ring-brand min-h-[44px];
+  }
+  .label { @apply mb-1 block text-xs font-medium uppercase tracking-wider text-brand; }
+  .prose-policy h2 { @apply mt-10 mb-3 text-2xl; }
+  .prose-policy h3 { @apply mt-6 mb-2 text-xl; }
+  .prose-policy p, .prose-policy li { @apply text-[15px] leading-7 text-ink/85; }
+  .prose-policy p { @apply mb-4; }
+  .prose-policy ul { @apply mb-4 list-disc space-y-1.5 pl-6; }
+  .prose-policy a { @apply text-brand underline underline-offset-2 hover:text-gold-700; }
+}
+
+/* Hide scrollbar on horizontal chip rows */
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+/* Decorative Banarasi-style zari border pattern (pure CSS, no asset needed) */
+.zari-border {
+  height: 10px;
+  background:
+    repeating-linear-gradient(90deg, #B8923A 0 6px, transparent 6px 12px),
+    linear-gradient(#B8923A, #B8923A);
+  background-size: 100% 2px, 100% 1px;
+  background-position: top, bottom;
+  background-repeat: no-repeat;
+  opacity: .9;
+}
+.motif-bg {
+  background-color: #063230;
+  background-image:
+    radial-gradient(circle at 50% 50%, rgba(184,146,58,.28) 0 2px, transparent 3px),
+    conic-gradient(from 45deg at 50% 50%, rgba(184,146,58,.12) 0 25%, transparent 0 50%, rgba(184,146,58,.12) 0 75%, transparent 0);
+  background-size: 28px 28px, 56px 56px;
+}
+.placeholder-fabric {
+  background-color: #F2E9D4;
+  background-image:
+    repeating-linear-gradient(45deg, rgba(184,146,58,.18) 0 1px, transparent 1px 10px),
+    repeating-linear-gradient(-45deg, rgba(11,79,76,.10) 0 1px, transparent 1px 10px);
+}

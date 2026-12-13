@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#0B4F4C"/>
+  <rect x="28" y="28" width="456" height="456" fill="none" stroke="#B8923A" stroke-width="6"/>
+  <rect x="44" y="44" width="424" height="424" fill="none" stroke="#B8923A" stroke-width="2" stroke-dasharray="10 8"/>
+  <path d="M256 92 L420 256 L256 420 L92 256 Z" fill="none" stroke="#B8923A" stroke-width="4"/>
+  <text x="256" y="298" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="190" font-weight="700" fill="#FAF5EA">A</text>
+  <text x="256" y="378" text-anchor="middle" font-family="Georgia, serif" font-size="34" letter-spacing="10" fill="#D9BE7A">SADBHAVANA</text>
+</svg>
